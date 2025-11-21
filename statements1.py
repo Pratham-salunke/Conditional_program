@@ -115,3 +115,12 @@
 # else:
 #     print("not ok")    
 
+# palindrome
+word = input("enter a word :")
+rev_word =''
+for char in word:
+    rev_word= char + rev_word
+if word==rev_word:
+    print(f'{word} is a palindrome')
+else:
+    print(f'{word} is not a palindrome')
