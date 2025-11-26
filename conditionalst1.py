@@ -41,5 +41,8 @@ for name,salary in stud.items():
      inc=salary*20/100
      emp=stud=[name],salary+inc
      print(emp)
+     
+print("thank you")
+     
   
          
